@@ -1,5 +1,5 @@
 eCommerce Marketing & Lead Funnel Analysis
-
+Future Interns — Data Science & Analytics Track- Task 3
 
 Project Overview
 This project analyses customer journey behaviour for a large-scale eCommerce platform using real-world behavioural
